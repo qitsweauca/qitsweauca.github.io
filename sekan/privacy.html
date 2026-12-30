@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sekan — 隱私權政策 / Privacy Policy</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --accent: #1d4e89;
+    --fg: #142235;
+    --bg: #f8fafc;
+    --muted: #56657a;
+    --card: #ffffff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --accent: #74b0ff;
+      --fg: #eef3f9;
+      --bg: #0f1824;
+      --muted: #98abc4;
+      --card: #162334;
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", "Noto Sans TC", "Segoe UI", sans-serif;
+    color: var(--fg);
+    background: var(--bg);
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 740px; margin: 0 auto; padding: 48px 24px 68px; }
+  h1 { font-size: 1.75rem; margin-bottom: 4px; }
+  h2 { font-size: 1.15rem; margin: 28px 0 8px; color: var(--accent); }
+  p, li { color: var(--muted); font-size: 0.97rem; margin-bottom: 6px; }
+  ul { padding-left: 22px; margin: 8px 0; }
+  .updated { font-size: 0.86rem; color: var(--muted); margin-bottom: 20px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .back { display: inline-block; margin-bottom: 24px; font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="index.html">← Sekan</a>
+  <h1>隱私權政策 / Privacy Policy</h1>
+  <p class="updated">更新日期 / Last updated: 2026-12-30</p>
+
+  <h2>我們收集不到你的資料 / We cannot collect your data</h2>
+  <p>Sekan 是一款「純本機」應用程式。你輸入或掃描的所有資料 — 3D 空間與物件掃描、掃描照片、物件、單位與裝置清單 — 全部只儲存在你自己的裝置上。</p>
+  <p>Sekan is a fully on-device app. Everything you enter or capture — 3D space and object scans, scan photos, properties, units, and device lists — is stored only on your own devices.</p>
+  <ul>
+    <li>沒有帳號或登入。 / There are no accounts and no sign-in.</li>
+    <li>我們不營運任何伺服器，也沒有任何管道可以看到你的資料。 / We operate no servers, and we have no channel through which we could see your data.</li>
+    <li>沒有分析、廣告或追蹤 SDK；沒有任何第三方追蹤程式庫。 / No analytics, ads, or tracking SDKs; no third-party tracking libraries at all.</li>
+    <li>不包含第三方金流 SDK 或雲端 AI 供應商連線。 / No third-party payment gateway SDKs or cloud AI provider connections are shipped.</li>
+  </ul>
+  <p><strong>少數需要區域網路或 Apple 服務的情況完全由你自己主動觸發</strong> — 把資料副本或 3D 掃描送到你自己的 Mac、連線你自己架設在區域網路內的本機模型伺服器，或當你要求把物件標在地圖上時，將地址文字送給 Apple 做地理編碼（見下方說明）。</p>
+  <p><strong>The few cases that use the network are always triggered by you</strong> — sending a copy of your data or 3D scan to your own Mac over your local network, connecting to a local-network model server you run yourself, or asking Apple to geocode an address text onto a map (described below).</p>
+
+  <h2>裝置上的處理 / On-device processing</h2>
+  <p>3D 深度估計、網格與 3DGS 重建完全在裝置上執行，結果只儲存在本機。相機影像與掃描照片不會離開你的手機。</p>
+  <p>3D depth estimation, mesh, and 3DGS reconstruction run entirely on device; results are stored locally only. Camera frames and scan photos never leave your phone.</p>
+
+  <h2>Apple 服務 / Apple services</h2>
+  <p>地圖定位使用 Apple 的地理編碼與地圖服務將地址轉為座標；此過程僅傳送地址文字給 Apple，受 Apple 隱私權政策約束。</p>
+  <p>Map pins use Apple's geocoding and maps services to turn an address into coordinates; only the address text is sent to Apple, under Apple's privacy policy.</p>
+
+  <h2>選用的區域網路 AI 模型 / Optional local-network AI model</h2>
+  <p>Sekan AI 預設完全在裝置上運作。若你選擇連接自己架設在區域網路內的語言模型伺服器，你輸入的指令與精簡的資料摘要只會傳送到你自己區域網路內的伺服器，不會經過網際網路。照片與 3D 掃描「不會」傳送。此功能預設關閉。</p>
+  <p>Sekan AI runs entirely on device by default. If you choose to connect a language-model server running on your own local network, the command you type and a minimal summary go only to your own LAN server and never traverse the internet. Photos and 3D scans are <strong>never</strong> sent. The feature is off by default.</p>
+
+  <h2>3D 掃描 / 3D scans</h2>
+  <p>你可以用相機與 LiDAR 掃描室內空間、戶外場域或 360° 物件，建立 3D 模型、平面圖與照片組。這些掃描與照片只儲存在你的裝置上。除非你自己把副本傳到你自己的 Mac（見下方）或主動匯出分享，否則不會離開裝置；我們與任何第三方都收不到。若你要掃描有人居住的空間，請先徵得住戶同意 — 那是你的法律義務，不是應用程式能代為處理的。</p>
+  <p>You can scan indoor rooms, outdoor spaces, or 360° objects with the camera and LiDAR to build 3D models, floor plans, and photo sets. Those scans and photos are stored only on your device. They leave it only if you send a copy to your own Mac (below) or explicitly export/share them; they reach neither us nor any third party. If you scan an occupied space, obtain the occupant's consent first — that duty is yours, and the app cannot discharge it for you.</p>
+
+  <h2>傳送到你自己的 Mac / Sending to your own Mac</h2>
+  <p>你可以把資料副本或 3D 掃描照片，透過你自己的區域網路傳送到你自己 Mac 上的 Sekan。傳輸全程加密，只發生在你的區域網路內，不經過網際網路，也不經過我們 — 我們沒有任何伺服器參與其中。副本送達後就存在那台 Mac 上，由你保管。</p>
+  <p>You can send a copy of your data or 3D scan photo set to Sekan on your own Mac, over your own local network. The transfer is encrypted, happens entirely inside your network, and passes through neither the internet nor us — we have no server involved in it. Once received, the copy lives on that Mac, in your keeping.</p>
+
+  <h2>資料保存與刪除 / Retention and deletion</h2>
+  <p>資料保存在你的裝置上，直到你刪除它。刪除是立即且本機的：刪掉一個空間、物件或掃描，它就從裝置上消失；刪除整個應用程式會移除全部資料。我們沒有副本可以刪，因為我們從來沒有收到過。你自己匯出的備份檔由你保管，也由你刪除。</p>
+  <p>Your data stays on your device until you delete it. Deletion is immediate and local: delete a space, property, or scan and it is gone from the device; deleting the app removes everything. We have no copy to delete, because we never received one. Backup files you export are yours to keep and yours to delete.</p>
+
+  <h2>撤回同意 / Withdrawing consent</h2>
+  <p>你可以隨時在「設定」中關閉區域網路模型伺服器，或在 iOS / macOS 系統「設定」中撤銷相機、麥克風、語音辨識與區域網路權限；撤銷後對應的功能會停用，其餘功能照常運作。</p>
+  <p>You can switch off a local-network model server in Settings at any time, or revoke system-level camera, microphone, speech-recognition, and local-network permissions in iOS or macOS Settings; the matching feature then stops, and the rest of the app carries on.</p>
+
+  <h2>第三方 / Third parties</h2>
+  <p>應用程式不會將你的資料交給任何第三方（地址定位僅透過 Apple 內建地理編碼服務）。我們不收集資料，也沒有任何第三方追蹤或金流 SDK。</p>
+  <p>The app shares your data with no third parties (address lookup uses only Apple's built-in geocoding service). We collect no data and ship no third-party tracking or payment SDKs.</p>
+
+  <h2>備份 / Backups</h2>
+  <p>你可以隨時將全部資料匯出為備份檔（可選用密碼加密）。備份檔由你保管與傳輸；我們無法存取。</p>
+  <p>You can export all data as a backup file (optionally passphrase-encrypted) at any time. You keep and move that file; we cannot access it.</p>
+
+  <h2>聯絡我們 / Contact</h2>
+  <p><a href="mailto:support@infraspecto.io">support@infraspecto.io</a></p>
+</main>
+</body>
+</html>
